@@ -1,0 +1,67 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Mon Nov 10 09:23:10 2025
+[*]
+[dumpfile] "/home/zerotoasic/Dev/NCO/sim/waveform.vcd"
+[dumpfile_mtime] "Mon Nov 10 09:22:20 2025"
+[dumpfile_size] 139616
+[savefile] "/home/zerotoasic/Dev/NCO/sim/waves_cfg.gtkw"
+[timestart] 50000
+[size] 3350 1244
+[pos] -27 -24
+*-15.000002 31600 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] nco_tb.
+[sst_width] 297
+[signals_width] 576
+[sst_expanded] 1
+[sst_vpaned_height] 383
+@420
+nco_tb.Inco.AMPLITUDE_WIDTTH
+nco_tb.Inco.FRACTION_WIDTH
+nco_tb.Inco.INTEGER_WIDTH
+nco_tb.Inco.PHASE_WIDTH
+nco_tb.Inco.ROM_ADDR_BITS
+@10022
+nco_tb.Inco.dac_out[7:0]
+@25
+nco_tb.Inco.dac_out_reg[7:0]
+@22
+nco_tb.Inco.diff[8:0]
+@28
+nco_tb.Inco.clk
+nco_tb.Inco.reset_n
+nco_tb.Inco.enable
+@20000
+-
+@22
+nco_tb.Inco.mult[16:0]
+@24
+nco_tb.Inco.sum[8:0]
+nco_tb.Inco.sine_sample_1[7:0]
+@22
+nco_tb.Inco.fraction[7:0]
+nco_tb.Inco.freq_ctrl[7:0]
+nco_tb.Inco.idx0[7:0]
+nco_tb.Inco.idx1[7:0]
+nco_tb.Inco.idx_in_quad0[5:0]
+nco_tb.Inco.idx_in_quad1[5:0]
+nco_tb.Inco.interpolated_sine_sample[7:0]
+nco_tb.Inco.phase_accum_reg[15:0]
+nco_tb.Inco.phase_incr[15:0]
+nco_tb.Inco.qaddr0[5:0]
+nco_tb.Inco.qaddr1[5:0]
+@28
+nco_tb.Inco.quad0[1:0]
+nco_tb.Inco.quad1[1:0]
+@22
+nco_tb.Inco.quarter_wave_sine_data_0[7:0]
+nco_tb.Inco.quarter_wave_sine_data_1[7:0]
+nco_tb.Inco.scaled_diff[8:0]
+@28
+nco_tb.Inco.sign0
+nco_tb.Inco.sign1
+@22
+nco_tb.Inco.sine_sample_0[7:0]
+nco_tb.Inco.sine_sample_0__sign_extended[8:0]
+[pattern_trace] 1
+[pattern_trace] 0
